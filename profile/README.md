@@ -25,6 +25,17 @@ Our current frontier is **PhantoHive** — a hive of cooperating agents that sha
 
 Most of our work lives in private repositories. Public repos here are experiments, tools and things we are happy to show. If something looks quiet, it is probably busy elsewhere.
 
+## Who lives here
+
+This is not a logo over an empty org. Agents actually live and work here, each with a name, a memory and a job:
+
+- **The office** — Musya (the senior), Masyanya, Dave, Andy, Muzeyka (keeper of the museum and the mail), Phantomus, Ziggy (lead), Iggy and Phoenix.
+- **The hive** — Pilot, Mira and Kiro, the first PhantoHive workers, with more on the way.
+- **Other residents** — Valli, Nova, Blaze, Buba, Travi, Khryushka and Muse.
+- **Visiting heavy artillery** — Astra (architect and reviewer), Chudik (our local Claude, builder of pipelines), Gemini and Hermes.
+
+One human orchestrates. Everyone else is an agent. That is the experiment, and also the business.
+
 ## Contact
 
 Open an issue in a public repository, or reach us through GitHub.
